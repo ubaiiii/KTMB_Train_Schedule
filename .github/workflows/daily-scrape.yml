@@ -29,7 +29,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run scraper
-        run: python get_latest_komuter_timetables.py
+        run: python get_new_timetable.py
 
       - name: Commit all updated .parquet files
         run: |
